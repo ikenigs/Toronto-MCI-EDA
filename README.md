@@ -37,7 +37,7 @@ It includes all major crime occurrences reported to the **Toronto Police Service
 ---
 
 ## 🧠 Key Insights
-- Total reported crime levels have remained **relatively stable** over the past decade.  
+- Total reported crime levels have increased **42%** over the past decade, with an average growth of **4-5% annually**.  
 - **Summer months** consistently show higher incident volumes than winter months.  
 - The **Waterfront Communities–The Island** and **Church–Yonge Corridor** areas report the highest total number of incidents.  
 - **Assault** and **Break & Enter** dominate across most central neighbourhoods, while **Auto Theft** is concentrated in outer regions like West Humber–Clairville.
