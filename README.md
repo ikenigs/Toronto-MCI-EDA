@@ -55,7 +55,7 @@ It includes all major crime occurrences reported to the **Toronto Police Service
 ## 📰 Related Medium Article
 
 This repository accompanies my Medium story:  
-👉 [Exploring Toronto’s Crime Data (2014–2024): A Real EDA in R]((https://medium.com/@ikenigs/exploring-torontos-crime-data-2014-2024-a-real-eda-in-r-91dc028bb02a))
+👉 [Exploring Toronto’s Crime Data (2014–2024): A Real EDA in R](https://medium.com/@ikenigs/exploring-torontos-crime-data-2014-2024-a-real-eda-in-r-91dc028bb02a)
 
 The article summarizes the analysis in a narrative format and focuses on data storytelling and visual insights.
 
